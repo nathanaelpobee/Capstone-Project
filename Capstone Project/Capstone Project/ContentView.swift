@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  Capstone Project
+//
+//  Created by DPI Student 013 on 7/2/26.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Color.purple
+            Circle()
+            Color.green
+        
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    ContentView()
+}
